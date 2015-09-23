@@ -9,7 +9,4 @@ Welcome to the CheatSheet wiki!
 **note1**
 Do not manually delete any folder or file from the product folder in C: 
 
-**Error3 :
 
-note:
-************NEVER DELETE ANYTHING, USE UNINSTALLER ONLY***************************
