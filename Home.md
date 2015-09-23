@@ -9,4 +9,9 @@ Welcome to the CheatSheet wiki!
 **note1**
 Do not manually delete any folder or file from the product folder in C: 
 
+framework developed for handling errors in RJIL use CLE(COMMON HANDLING AND ERROR HANDLING)
+SLA: Service level Agreement
+check points to maintain the stAte of process & avoid duplication
+CDM: Canonical Data Mode
+
 
