@@ -6,6 +6,4 @@ Welcome to the CheatSheet wiki!
  It is version problem of Tibco check versions of your installable.
  Initially TRA 32 bit was installed and error was solved by installing Tibco TRA 64 bit version
 
-**note :Do not manually delete any folder or file from the product folder in C: 
-
-**Error3 :
+**Note :Do not manually delete any folder or file from the product folder in C: 
