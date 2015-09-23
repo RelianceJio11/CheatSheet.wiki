@@ -9,3 +9,5 @@ Welcome to the CheatSheet wiki!
 **note :Do not manually delete any folder or file from the product folder in C: 
 
 **Error3 :
+
+note:
