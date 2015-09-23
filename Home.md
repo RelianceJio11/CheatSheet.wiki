@@ -11,6 +11,12 @@ Welcome to the ChitSheet wiki!
 Do not manually delete any folder or file from the product folder in C: 
 
 
+**Error2 : Error in Engine command while using checkpoint for recovery**
+
+Solution:
+Enter the following in the Test Engine User args field of the Advanced Test Settings dialog while testing. 
+-bw.engine.enableJobRecovery true -bw.engine.autoCheckpointRestart false
+
 
 
 
