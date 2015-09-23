@@ -1,4 +1,4 @@
-Welcome to the CheatSheet wiki!
+Welcome to the ChitSheet wiki!
 
  **Error1 :RV Error-native implementation required**
 
@@ -9,6 +9,8 @@ Welcome to the CheatSheet wiki!
 **Note1**
 
 Do not manually delete any folder or file from the product folder in C: 
+
+
 
 
 
