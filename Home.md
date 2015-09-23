@@ -11,3 +11,4 @@ Welcome to the CheatSheet wiki!
 **Error3 :
 
 note:
+************NEVER DELETE ANYTHING, USE UNINSTALLER ONLY***************************
