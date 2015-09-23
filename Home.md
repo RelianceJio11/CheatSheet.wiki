@@ -1,0 +1,7 @@
+Welcome to the CheatSheet wiki!
+
+ **Error1 :RV Error-native implementation required**
+
+ Solution: 
+ It is version problem of Tibco check versions of your installable.
+ Initially TRA 32 bit was installed and error was solved by installing Tibco TRA 64 bit version
