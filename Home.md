@@ -1,4 +1,11 @@
-Welcome to the ChitSheet wiki!
+Welcome to the CheatSheet wiki!
+For JDBC Connection:
+Copy a File called ojdbc6.jar from C/oracle.exe/app/oracle/product/11.2/server/jdbc/lib
+and paste it to C/tibco/bw/5.9/bin  and to C/tibco/tra/5.7/lib.
+
+For JMS Connection:
+Whil connecting with server,if we found error like name not found then
+Copy Factories.CONF file from C/tibco/ems/6.3/samples  and paste it to C/tibco/EMS/6.3
 
  **Error1 :RV Error-native implementation required**
 
@@ -16,6 +23,11 @@ Do not manually delete any folder or file from the product folder in C:
 Solution:
 Enter the following in the Test Engine User args field of the Advanced Test Settings dialog while testing. 
 -bw.engine.enableJobRecovery true -bw.engine.autoCheckpointRestart false
+
+Error3: Null pointer Exception 
+
+Solution: Check whether data you are trying to update or insert are pointing to proper location.It can also be because of Bad Mapping.
+
 
 
 
