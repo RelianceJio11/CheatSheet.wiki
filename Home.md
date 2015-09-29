@@ -29,7 +29,8 @@ Error3: Null pointer Exception
 Solution: Check whether data you are trying to update or insert are pointing to proper location.It can also be because of Bad Mapping.
 
 
+**Note2**
+While using Group Activity,It is necessary that you specify index to the Input parameters.
 
-
-
-
+**Note3**
+While Updating or writing a Query if in sql statment you have written a parameter which equals to ? then in prepared parameters it must be defined in same sequence as it is written above.
