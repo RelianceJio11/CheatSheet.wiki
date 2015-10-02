@@ -34,3 +34,25 @@ While using Group Activity,It is necessary that you specify index to the Input p
 
 **Note3**
 While Updating or writing a Query if in sql statment you have written a parameter which equals to ? then in prepared parameters it must be defined in same sequence as it is written above.
+
+Error4: Connection refused or Connection timed out error while using HTTP Request and Response.
+
+Solution: While Running Run both the processes containing HTTP send Request and HTTP Receiver Simultaneously.
+
+Error5: JDBC Error Reported The network adapter could not establish the connection.
+
+Solution: Check your JDBC Conection.
+
+Error6: The Document is not a well formed Document.
+
+Solution: You are Mapped Wrong Check the Input Mapping.
+
+Error7: Process Initialization Failed error
+
+Solution: At Input Mapping you are trying to Map Repeating Element With the Non repeating one. check that and give value or Index variable(if using Group) at filter option.
+
+Error8: Binding Error Occurs input/output Data Invalid
+
+Solution: Check Input Mapping Datatype of the elements should be same while Mapping.  
+
+
