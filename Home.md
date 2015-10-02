@@ -7,6 +7,9 @@ For JMS Connection:
 Whil connecting with server,if we found error like name not found then
 Copy Factories.CONF file from C/tibco/ems/6.3/samples  and paste it to C/tibco/EMS/6.3
 
+For HTTP Connection:
+The Port number should be Above 9000 for Proper Connection.
+
  **Error1 :RV Error-native implementation required**
 
  Solution: 
@@ -53,6 +56,12 @@ Solution: At Input Mapping you are trying to Map Repeating Element With the Non 
 
 Error8: Binding Error Occurs input/output Data Invalid
 
-Solution: Check Input Mapping Datatype of the elements should be same while Mapping.  
+Solution: Check Input Mapping Datatype of the elements should be same while Mapping. 
+
+Error9: Input data Invalid. Specific element is NAN(Not a No.)
+
+Solution: Wrong Mapping in the XPath Formula Builder check that one. 
+
+
 
 
