@@ -62,13 +62,13 @@ Solution: Check Input Mapping Datatype of the elements should be same while Mapp
 
 Solution: Wrong Mapping in the XPath Formula Builder check that one. 
 
-Error 10: Premature End of file in Parse XML
+**Error 10: Premature End of file in Parse XML
 Solution: Read file output is not mapped to Parse XML In Input tab
 
-Error 11: Not going inside the group while running the process
+**Error 11: Not going inside the group while running the process
 Solution: truncate all tables related to group activity
 
-Error 12: java.lang.OutofMemoryException
+**Error 12: java.lang.OutofMemoryException
 Solution: More than 1 more process are tested together
 
 
