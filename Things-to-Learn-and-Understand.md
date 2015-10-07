@@ -58,22 +58,22 @@ CDM: Canonical Data Mode
 max jobs, flow limit , acivation limit  ???
 
 **Questions:**
-1. What is the TRA and it's role in TIBCO BW?
+Q.1. What is the TRA and it's role in TIBCO BW?
 
-2. Which web server implementation is used by default in ActiveMatrix BusinessWorks?
+Q.2. Which web server implementation is used by default in ActiveMatrix BusinessWorks?
 
-3. What is a domain?
+Q.3. What is a domain?
 
-4. How can a custom database driver be added to TIBCO Runtime Agent?
+Q.4. How can a custom database driver be added to TIBCO Runtime Agent?
 
-5. How can you catch a error that happens in your process?
+Q.5. How can you catch a error that happens in your process?
 
-6. Which activities prohibit transitions to other activities?
+Q.6. Which activities prohibit transitions to other activities?
 
-7.What is a use of the End activity?
+Q.7.What is a use of the End activity?
 
-8. A process must handle over one hundred thousand records in a file, one at a time. Then a service must return    each record as either found or not found. Lastly, the process must record how many records were found and not  found. Which type of variable is most appropriate for this implementation?
+Q.8. A process must handle over one hundred thousand records in a file, one at a time. Then a service must return    each record as either found or not found. Lastly, the process must record how many records were found and not  found. Which type of variable is most appropriate for this implementation?
 
-9. What is the usage of BW sequencing key. Give an example
+Q.9. What is the usage of BW sequencing key. Give an example
 
-10. What is a checkpoint
+Q.10. What is a checkpoint
