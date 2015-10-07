@@ -1,4 +1,5 @@
 **Acronyms**
+
 TIBCO: The Information Bus Company
 
 ESB : Enterprise Service Bus
@@ -74,7 +75,7 @@ MACD: Move Add Change Delete
 U2C: Usage to Charging
 
 
-External Systems Used In TIBCO 
+**External Systems Used In TIBCO **
 
 NE: Notification Engine (Sends Notification to Customer, Agent, Dealer)
 
