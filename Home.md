@@ -76,7 +76,7 @@ Solution: truncate all tables related to group activity
 
 Solution: More than 1 more process are tested together
 
-
+Error:If your transition skips the loop, check the data in the group, check conditions or maybe there is a mistake in the activity inside the group.
 
 
 
