@@ -1,7 +1,9 @@
-**Three maimn things to learn**
+**Three main things to learn**
+
 **1) Java 2)Linux 3)Database**
 
 **In Java,**
+
 constructors
 try catch finally
 constructor overloading
