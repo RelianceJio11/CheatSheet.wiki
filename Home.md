@@ -60,17 +60,20 @@ Solution: At Input Mapping you are trying to Map Repeating Element With the Non 
 
 Solution: Check Input Mapping Datatype of the elements should be same while Mapping. 
 
-**Error9: Input data Invalid. Specific element is NAN(Not a No.)**
+****Error9: Input data Invalid. Specific element is NAN(Not a No.)****
 
 Solution: Wrong Mapping in the XPath Formula Builder check that one. 
 
-**Error 10: Premature End of file in Parse XML
+****Error 10: Premature End of file in Parse XML**
+
 Solution: Read file output is not mapped to Parse XML In Input tab
 
-**Error 11: Not going inside the group while running the process
+****Error 11: Not going inside the group while running the process**
+
 Solution: truncate all tables related to group activity
 
-**Error 12: java.lang.OutofMemoryException
+****Error 12: java.lang.OutofMemoryException**
+
 Solution: More than 1 more process are tested together
 
 
@@ -78,35 +81,6 @@ Solution: More than 1 more process are tested together
 
 
 ************NEVER DELETE ANYTHING, USE UNINSTALLER ONLY***************************
-constructors
-try catch finally
-constructor overloading
-function overloading
-interfaces
-abstract classes
-Normalisation in data
-what is enterprise architecture?
-
-SOAP
-REST
-JSON
-multicasting vs broadcasting
-Notes:
-1) factories.conf - for servers configuation
-)  C:\oraclexe\app\oracle\product\11.2.0\server\jdbc\lib needs to be copied in TRA lib for JDBC connection
-3) read file vs parse data : read file reads entire file whereas parse data takes data or records in small chunk
-9/9/2015
-global variables
-shared variables
-job shared variable
-process variables
-ack modes of QUeue
-11/09/2015
-framework developed for handling errors in RJIL use CLE(COMMON HANDLING AND ERROR HANDLING)
-SLA: Service level Agreement
-check points to maintain the stAte of process & avoid duplication
-CDM: Canonical Data Mode
-max jobs, flow limit , acivation limit  ???
 
 21/09/2015
 
