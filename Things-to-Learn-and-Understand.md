@@ -72,7 +72,7 @@ max jobs, flow limit , acivation limit  ???
 
 7.What is a use of the End activity?
 
-8. A process must handle over one hundred thousand records in a file, one at a time. Then a service must return each record as either found or not found. Lastly, the process must record how many records were found and not found. Which type of variable is most appropriate for this implementation?
+8. A process must handle over one hundred thousand records in a file, one at a time. Then a service must return    each record as either found or not found. Lastly, the process must record how many records were found and not  found. Which type of variable is most appropriate for this implementation?
 
 9. What is the usage of BW sequencing key. Give an example
 
