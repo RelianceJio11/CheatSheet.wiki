@@ -23,6 +23,10 @@ The Port number should be Above 9000 for Proper Connection.
 Do not manually delete any folder or file from the product folder in C: 
 
 
+**Important Note :  Don't extract different Zip files in same Folder.  
+
+
+
 **Error2 : Error in Engine command while using checkpoint for recovery**
 
 Solution:
